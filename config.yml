@@ -1,0 +1,34 @@
+# Settings for the "Manage photos" page at yoursite.com/admin
+backend:
+  name: github
+  repo: patriottesting/patriot-website
+  branch: main
+  commit_messages:
+    update: "Update project photos"
+
+site_url: https://patriottestingandinspections.com
+logo_url: /logo.jpg
+media_folder: photos
+public_folder: photos
+
+collections:
+  - name: site
+    label: Website
+    files:
+      - name: projects
+        label: Project photos
+        file: projects.json
+        format: json
+        fields:
+          - name: projects
+            label: Projects (the first one shows first on the website)
+            label_singular: Project
+            widget: list
+            add_to_top: true
+            summary: "{{fields.title}} · {{fields.place}}"
+            fields:
+              - { name: photo, label: Photo, widget: image }
+              - { name: title, label: Project name, widget: string }
+              - { name: place, label: "Location (city, state)", widget: string, required: false }
+              - { name: work, label: Testing we did, widget: string, required: false }
+              - { name: year, label: Year, widget: string, required: false }
