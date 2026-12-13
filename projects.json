@@ -1,3 +1,144 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "photo": "/photos/dam-project-staging-area.jpg",
+      "title": "Dam project staging area",
+      "place": "",
+      "work": "Canyon river site overview",
+      "year": ""
+    },
+    {
+      "photo": "/photos/dam-spillway-rock-excavation.jpg",
+      "title": "Dam rock excavation",
+      "place": "",
+      "work": "Excavation and rock cut work",
+      "year": ""
+    },
+    {
+      "photo": "/photos/dam-site-grout-plant.jpg",
+      "title": "Dam site grout plant",
+      "place": "",
+      "work": "Grouting and excavation work",
+      "year": ""
+    },
+    {
+      "photo": "/photos/night-concrete-pour.jpg",
+      "title": "Night concrete pour",
+      "place": "",
+      "work": "Concrete placement",
+      "year": ""
+    },
+    {
+      "photo": "/photos/highway-asphalt-paving.jpg",
+      "title": "Highway asphalt paving",
+      "place": "",
+      "work": "Asphalt paving and compaction",
+      "year": ""
+    },
+    {
+      "photo": "/photos/wind-farm-access-road.jpg",
+      "title": "Wind farm access road",
+      "place": "",
+      "work": "Aggregate base construction",
+      "year": ""
+    },
+    {
+      "photo": "/photos/wind-farm-road-water-truck.jpg",
+      "title": "Wind farm road construction",
+      "place": "",
+      "work": "Aggregate base and moisture control",
+      "year": ""
+    },
+    {
+      "photo": "/photos/aggregate-stockpile.jpg",
+      "title": "Aggregate production stockpile",
+      "place": "",
+      "work": "Aggregate production",
+      "year": ""
+    },
+    {
+      "photo": "/photos/asphalt-mix-lab-samples.jpg",
+      "title": "Asphalt mix samples in the lab",
+      "place": "",
+      "work": "Asphalt testing",
+      "year": ""
+    },
+    {
+      "photo": "/photos/earthwork-scraper.jpg",
+      "title": "Earthwork with scraper",
+      "place": "",
+      "work": "Mass grading",
+      "year": ""
+    },
+    {
+      "photo": "/photos/earthwork-scraper-subgrade.jpg",
+      "title": "Scraper on subgrade",
+      "place": "",
+      "work": "Earthwork and subgrade",
+      "year": ""
+    },
+    {
+      "photo": "/photos/earthwork-excavator-scraper.jpg",
+      "title": "Earthwork crew",
+      "place": "",
+      "work": "Excavation and grading",
+      "year": ""
+    },
+    {
+      "photo": "/photos/drilled-shaft-rebar-cage.jpg",
+      "title": "Drilled shaft rebar cage",
+      "place": "",
+      "work": "Foundation reinforcement",
+      "year": ""
+    },
+    {
+      "photo": "/photos/substation-rebar-cage.jpg",
+      "title": "Substation foundation cage",
+      "place": "",
+      "work": "Foundation reinforcement",
+      "year": ""
+    },
+    {
+      "photo": "/photos/transmission-line-rebar-cages.jpg",
+      "title": "Transmission line foundation cages",
+      "place": "",
+      "work": "Foundation reinforcement",
+      "year": ""
+    },
+    {
+      "photo": "/photos/geogrid-installation.jpg",
+      "title": "Geogrid and geotextile installation",
+      "place": "",
+      "work": "Subgrade stabilization",
+      "year": ""
+    },
+    {
+      "photo": "/photos/nuclear-gauge-density-test.jpg",
+      "title": "Field density testing",
+      "place": "",
+      "work": "Nuclear gauge compaction testing",
+      "year": ""
+    },
+    {
+      "photo": "/photos/storm-drain-trench.jpg",
+      "title": "Storm drain trench",
+      "place": "",
+      "work": "Utility trench backfill",
+      "year": ""
+    },
+    {
+      "photo": "/photos/bridge-deck-pour.jpg",
+      "title": "Bridge deck pour",
+      "place": "",
+      "work": "Bridge deck concrete placement",
+      "year": ""
+    },
+    {
+      "photo": "/photos/bridge-deck-pump-truck.jpg",
+      "title": "Bridge deck concrete pumping",
+      "place": "",
+      "work": "Bridge deck concrete placement",
+      "year": ""
+    }
+  ]
 }
