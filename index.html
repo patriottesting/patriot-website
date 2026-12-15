@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://patriottestingandinspections.com/">
 <link rel="canonical" href="https://patriottestingandinspections.com/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Patriot Testing and Inspections, LLC","description":"ODOT and ITD certified construction materials testing and inspection: soils, aggregates, concrete, asphalt and nuclear gauge field density testing.","url":"https://patriottestingandinspections.com/","image":"https://patriottestingandinspections.com/hero-wide.jpg","logo":"https://patriottestingandinspections.com/hero-wide.jpg","telephone":"+1-208-741-0811","email":"info@patriottestingandinspections.com","address":{"@type":"PostalAddress","streetAddress":"250 2nd St W","addressLocality":"Huntington","addressRegion":"OR","postalCode":"97907","addressCountry":"US"},"areaServed":["Oregon","Idaho"],"founder":[{"@type":"Person","name":"Jazzmine Crank","jobTitle":"CEO","telephone":"+1-208-741-0811","email":"jcrank.pti@gmail.com"},{"@type":"Person","name":"Eddy Crank","jobTitle":"President","telephone":"+1-541-709-0095","email":"ecrank.pti@gmail.com"},{"@type":"Person","name":"Josh Williams","jobTitle":"Director of Operations","telephone":"+1-541-391-6451","email":"j.g.williams.pti@gmail.com"}],"knowsAbout":["Construction materials testing","Soils testing","Aggregate gradations","Concrete testing","Asphalt testing","Nuclear gauge density testing","Special inspection"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","foundingDate":"2026-12","name":"Patriot Testing and Inspections, LLC","description":"ODOT and ITD certified construction materials testing and inspection: soils, aggregates, concrete, asphalt and nuclear gauge field density testing.","url":"https://patriottestingandinspections.com/","image":"https://patriottestingandinspections.com/hero-wide.jpg","logo":"https://patriottestingandinspections.com/hero-wide.jpg","telephone":"+1-208-741-0811","email":"info@patriottestingandinspections.com","address":{"@type":"PostalAddress","streetAddress":"250 2nd St W","addressLocality":"Huntington","addressRegion":"OR","postalCode":"97907","addressCountry":"US"},"areaServed":["Oregon","Idaho"],"founder":[{"@type":"Person","name":"Jazzmine Crank","jobTitle":"CEO","telephone":"+1-208-741-0811","email":"jcrank.pti@gmail.com"},{"@type":"Person","name":"Eddy Crank","jobTitle":"President","telephone":"+1-541-709-0095","email":"ecrank.pti@gmail.com"},{"@type":"Person","name":"Josh Williams","jobTitle":"Director of Operations","telephone":"+1-541-391-6451","email":"j.g.williams.pti@gmail.com"}],"knowsAbout":["Construction materials testing","Soils testing","Aggregate gradations","Concrete testing","Asphalt testing","Nuclear gauge density testing","Special inspection"]}</script>
 <link rel="icon" href="logo.jpg">
 <style>
 :root{--navy:#1B2A4A;--deep:#14203A;--line:#2B3A5C;--red:#B22234;--red-d:#8E1B29;--pink:#E8A0A5;--paper:#F6F4EF;--sand:#E9E5DC;--ink:#1B2A4A;--muted:#3F4A63;--soft:#C9CEDA;--edge:#DAD6CC}
@@ -274,7 +274,7 @@ footer a{color:var(--soft)}
 <div class="wrap">
 <div><b>Patriot Testing and Inspections, LLC</b><br>250 2nd St W, Huntington, OR 97907<br>ODOT and ITD certified lab · Licensed in Oregon and Idaho<br>Family owned and operated</div>
 <div>Company email: <a href="mailto:info@patriottestingandinspections.com">info@patriottestingandinspections.com</a><br><span id="foot"></span></div>
-<div>© 2027 Patriot Testing and Inspections, LLC<br><a href="careers.html">Careers</a> · <a href="privacy.html">Privacy policy</a></div>
+<div>© 2026 Patriot Testing and Inspections, LLC<br><a href="careers.html">Careers</a> · <a href="privacy.html">Privacy policy</a></div>
 </div>
 </footer>
 
@@ -302,7 +302,7 @@ document.getElementById('credlist').innerHTML=creds.map(c=>`<li>${tick}<div><b>$
 const pg=document.getElementById('pgrid');let projects=[];
 const lb=document.getElementById('lb');
 const showProjects=()=>{
-if(!projects.length){pg.style.display='block';pg.innerHTML='<div class="empty"><b>Project photos coming soon</b>Patriot opens for work in January 2027. Photos from our jobs will be posted here as projects get underway.</div>';return;}
+if(!projects.length){pg.style.display='block';pg.innerHTML='<div class="empty"><b>Project photos coming soon</b>Patriot was established in December 2026. Photos from our jobs will be posted here as projects get underway.</div>';return;}
 pg.style.display='';pg.innerHTML=projects.map((p,i)=>`<button type="button" class="proj" data-i="${i}"><img src="${esc(p.photo)}" alt="${esc(p.title)}" loading="lazy"><div><b>${esc(p.title)}</b><span>${esc([p.place,p.year].filter(Boolean).join(' · '))}</span>${p.work?`<span>${esc(p.work)}</span>`:''}</div></button>`).join('');};
 fetch('projects.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{projects:[]}).then(d=>{projects=(d.projects||[]).filter(p=>p&&p.photo).map(p=>({...p,photo:String(p.photo).replace(/^\//,'')}));showProjects();}).catch(()=>showProjects());
 showProjects();
